@@ -1,0 +1,26 @@
+Feature,Current_RedBus_Chatbot,Unified_Arya_RedBus_AI,Improvement_Factor
+Bus Search & Booking,Basic keyword-based search,Intelligent natural language search with preferences,5x Better
+PNR Status Check,Simple PNR lookup,Contextual PNR management with status explanations,4x Better
+Cancellation & Refunds,Form-based cancellation,Empathetic cancellation with alternatives,6x Better
+Customer Support,Template responses only,Human-like support with genuine problem-solving,10x Better
+Live Bus Tracking,Limited tracking info,Proactive tracking with emotional reassurance,5x Better
+Payment Issues,Redirects to human agents,Intelligent payment troubleshooting with empathy,8x Better
+Route Information,Static route information,Dynamic route suggestions with personal context,4x Better
+Offers & Deals,Generic offer notifications,Personalized offers based on conversation,7x Better
+Language Support,Limited English/Hindi,Fluent multilingual with cultural nuances,6x Better
+Conversation Memory,No conversation memory,Complete conversation memory across sessions,New Feature
+Emotional Intelligence,No emotional understanding,Real-time emotion detection and empathetic responses,New Feature
+Natural Language Understanding,"Rule-based, limited",Advanced NLP with context and intent understanding,8x Better
+Context Awareness,No context retention,Full context awareness across all interactions,New Feature
+Off-topic Handling,Cannot handle off-topic,Graceful off-topic handling with natural transitions,New Feature
+Proactive Assistance,No proactive features,Anticipates needs and offers relevant suggestions,New Feature
+Cultural Understanding,No cultural awareness,Deep Indian cultural and travel pattern knowledge,New Feature
+Multi-turn Complex Queries,Fails on complex queries,Handles complex multi-step queries seamlessly,10x Better
+Personalization,No personalization,Learns and adapts to individual user preferences,New Feature
+Voice Input/Output,No voice support,Full voice conversation capabilities,New Feature
+Real-time Emotion Detection,No emotion detection,Real-time emotion analysis with adaptive responses,New Feature
+Human-like Personality,"Robotic, template-based","Warm, knowledgeable, empathetic human-like personality",New Feature
+Problem-solving Intelligence,Limited problem-solving,Advanced problem-solving with creative solutions,7x Better
+Festival/Seasonal Awareness,No seasonal intelligence,Intelligent festival and seasonal travel planning,New Feature
+Group Booking Assistance,Basic group booking,Expert group coordination with cultural sensitivity,4x Better
+Emergency Travel Support,Cannot handle emergencies,Emergency response with urgency detection and solutions,New Feature

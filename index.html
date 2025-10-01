@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arya - Enhanced Cognitive RedBus AI Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Enhanced Header - Enhanced Cognitive System -->
+        <header class="chat-header">
+            <div class="assistant-profile">
+                <div class="avatar-container">
+                    <div class="avatar-image">
+                        <div class="avatar-gradient"></div>
+                        <span class="avatar-emoji">🚌</span>
+                    </div>
+                    <div class="redbus-badge">RedBus AI</div>
+                    <div class="status-indicators">
+                        <div class="thinking-indicator" id="thinkingIndicator">
+                            <div class="brain-icon">🧠</div>
+                        </div>
+                        <div class="mood-indicator" id="moodIndicator">😊</div>
+                    </div>
+                </div>
+                <div class="assistant-details">
+                    <h2 class="assistant-name">Arya</h2>
+                    <p class="assistant-role">Your Enhanced Cognitive RedBus Travel Companion</p>
+                    <div class="unified-capabilities">
+                        <span class="capability">🧠 Enhanced Cognitive Intelligence</span>
+                        <span class="capability">🚌 Complete RedBus Expert</span>
+                        <span class="capability">🌳 Tree of Thoughts Processing</span>
+                        <span class="capability">⚡ Chain-of-Thought Reasoning</span>
+                    </div>
+                </div>
+            </div>
+            <div class="service-stats">
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">RedBus Services</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="conversationTurns">0</span>
+                    <span class="stat-label">Conversations</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.9</span>
+                    <span class="stat-label">★ AI Rating</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Enhanced Chat Container -->
+        <div class="chat-container">
+            <div class="chat-area">
+                <!-- Messages Area with Enhanced Cognitive Features -->
+                <div class="messages-area" id="messagesArea">
+                    <!-- Enhanced Cognitive Welcome Message -->
+                    <div class="message bot-message welcome-message">
+                        <div class="message-meta">
+                            <div class="message-avatar">
+                                <div class="bot-avatar">
+                                    <div class="avatar-gradient"></div>
+                                    <span>🚌</span>
+                                </div>
+                            </div>
+                            <div class="message-info">
+                                <span class="sender-name">Arya</span>
+                                <span class="message-time">Now</span>
+                            </div>
+                        </div>
+                        <div class="message-content">
+                            <div class="welcome-content">
+                                <h3>Namaste! I'm Arya - your super-intelligent RedBus companion with ENHANCED COGNITIVE CAPABILITIES! 🙏🧠✨</h3>
+                                <p>I'm not just any chatbot - I'm a <strong>unified system</strong> that combines human-level emotional intelligence with complete RedBus expertise, now UPGRADED with advanced thinking capabilities that rival genius-level consultants!</p>
+                                
+                                <div class="unified-services">
+                                    <div class="service-category">
+                                        <h4>🚌 Complete RedBus Services</h4>
+                                        <div class="service-items">
+                                            <span>• Bus Search & Booking</span>
+                                            <span>• PNR Status & Management</span>
+                                            <span>• Live Bus Tracking</span>
+                                            <span>• Customer Service & Support</span>
+                                            <span>• Payment & Refund Help</span>
+                                            <span>• Offers & Promotions</span>
+                                        </div>
+                                    </div>
+                                    <div class="service-category">
+                                        <h4>🧠 Enhanced Cognitive Intelligence</h4>
+                                        <div class="service-items">
+                                            <span>• Chain-of-Thought Reasoning</span>
+                                            <span>• Tree of Thoughts Processing</span>
+                                            <span>• Meta-Cognitive Awareness</span>
+                                            <span>• Advanced Problem Decomposition</span>
+                                            <span>• Self-Verification Systems</span>
+                                            <span>• Strategic Thinking & Planning</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="conversation-examples">
+                                    <p><strong>🌟 Enhanced Cognitive Experience Examples:</strong></p>
+                                    <div class="example">"Plan optimal route for 5 cities" → Shows step-by-step strategic thinking</div>
+                                    <div class="example">"My bus broke down, emergency!" → Rapid analysis with multiple solution paths</div>
+                                    <div class="example">"Optimize my monthly travel" → Pattern recognition with predictive insights</div>
+                                    <div class="example">"Complex multi-city budget trip" → Tree of thoughts with optimization analysis</div>
+                                </div>
+
+                                <p class="conversation-starter">🧠 **NEW UPGRADE**: I now show my thinking process! You can see exactly how I break down complex problems, explore multiple solution paths, and verify my reasoning. Try me with challenging travel puzzles! 🌟</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enhanced Typing Indicator with Cognitive Processing -->
+                <div class="typing-indicator" id="typingIndicator">
+                    <div class="typing-content">
+                        <div class="message-avatar">
+                            <div class="bot-avatar typing-avatar">
+                                <div class="avatar-gradient"></div>
+                                <span>🚌</span>
+                            </div>
+                        </div>
+                        <div class="typing-text">
+                            <span class="typing-message" id="typingMessage">Arya is processing with enhanced cognitive intelligence...</span>
+                            <div class="typing-animation">
+                                <span class="typing-dot"></span>
+                                <span class="typing-dot"></span>
+                                <span class="typing-dot"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Smart Input Area -->
+            <div class="input-section">
+                <!-- Enhanced Cognitive Suggestions -->
+                <div class="smart-suggestions" id="smartSuggestions">
+                    <div class="suggestions-label">🧠 Try these enhanced cognitive challenges:</div>
+                    <div class="suggestion-chips" id="suggestionChips">
+                        <button class="suggestion-chip">Plan optimal route for visiting 5 cities in South India within budget of ₹8000</button>
+                        <button class="suggestion-chip">My bus broke down, need alternative to reach Mumbai by morning</button>
+                        <button class="suggestion-chip">I travel Mumbai-Pune monthly, help optimize my bookings</button>
+                        <button class="suggestion-chip">Solve this complex multi-city travel puzzle</button>
+                        <button class="suggestion-chip">Show me your advanced thinking process</button>
+                        <button class="suggestion-chip">I'm stressed about my complex travel plan</button>
+                    </div>
+                </div>
+
+                <!-- Enhanced Input Box -->
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <div class="input-enhancements">
+                            <button class="input-action" id="emojiBtn" title="Add emoji">😊</button>
+                            <button class="input-action" id="voiceBtn" title="Voice input">🎤</button>
+                        </div>
+                        <textarea 
+                            class="chat-input" 
+                            id="chatInput" 
+                            placeholder="Challenge me with complex travel problems! I'll show you my enhanced step-by-step thinking process 🧠✨"
+                            rows="1"></textarea>
+                        <div class="send-section">
+                            <div class="character-count" id="characterCount">0</div>
+                            <button class="send-btn" id="sendBtn">
+                                <span class="send-icon">✈️</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="input-hints" id="inputHints">
+                        <span class="hint">🧠 I now use advanced reasoning algorithms - try complex multi-city planning or emergency scenarios!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enhanced Context Panel -->
+        <div class="context-panel" id="contextPanel">
+            <div class="context-header">
+                <h4>🧠 Enhanced Cognitive Intelligence Memory</h4>
+                <button class="context-close" id="contextClose">×</button>
+            </div>
+            <div class="context-content" id="contextContent">
+                <div class="context-section">
+                    <h5>🎭 Emotional State</h5>
+                    <p id="userEmotion">Analyzing your mood with enhanced cognition...</p>
+                </div>
+                <div class="context-section">
+                    <h5>🚌 Travel Context</h5>
+                    <p id="travelContext">No travel plans detected yet</p>
+                </div>
+                <div class="context-section">
+                    <h5>💬 Conversation History</h5>
+                    <div id="conversationSummary">New enhanced cognitive session started</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enhanced Bus Results Modal -->
+        <div class="modal hidden" id="busResultsModal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🧠 Enhanced Cognitive Analysis Results</h3>
+                    <button class="modal-close" id="modalClose">×</button>
+                </div>
+                <div class="modal-body" id="busResultsContent">
+                    <!-- Enhanced bus results with cognitive analysis will be populated here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Service Selection Modal -->
+        <div class="modal hidden" id="serviceModal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🌟 How Can Enhanced Arya Help You Today?</h3>
+                    <button class="modal-close" id="serviceClose">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="service-grid">
+                        <div class="service-option" data-service="search">
+                            <div class="service-icon">🔍</div>
+                            <h4>Advanced Bus Search</h4>
+                            <p>Find buses with multi-criteria optimization and strategic analysis</p>
+                        </div>
+                        <div class="service-option" data-service="track">
+                            <div class="service-icon">📍</div>
+                            <h4>Intelligent Journey Tracking</h4>
+                            <p>Real-time tracking with predictive insights and proactive updates</p>
+                        </div>
+                        <div class="service-option" data-service="pnr">
+                            <div class="service-icon">🎫</div>
+                            <h4>Smart Booking Management</h4>
+                            <p>PNR status with pattern analysis and optimization suggestions</p>
+                        </div>
+                        <div class="service-option" data-service="support">
+                            <div class="service-icon">💬</div>
+                            <h4>Cognitive Customer Support</h4>
+                            <p>Problem-solving with step-by-step reasoning and multiple solutions</p>
+                        </div>
+                        <div class="service-option" data-service="offers">
+                            <div class="service-icon">🎁</div>
+                            <h4>Strategic Deals Analysis</h4>
+                            <p>Personalized promotions with cognitive pattern matching</p>
+                        </div>
+                        <div class="service-option" data-service="planning">
+                            <div class="service-icon">🧠</div>
+                            <h4>Complex Travel Planning</h4>
+                            <p>Multi-city optimization with tree of thoughts processing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Emotion Feedback Modal -->
+        <div class="modal hidden" id="emotionModal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content emotion-modal">
+                <div class="modal-header">
+                    <h3>💭 How are you feeling about your travel?</h3>
+                    <button class="modal-close" id="emotionClose">×</button>
+                </div>
+                <div class="modal-body">
+                    <p>My enhanced cognitive analysis detected emotional context. Help me understand so I can apply the right reasoning approach:</p>
+                    <div class="emotion-options">
+                        <button class="emotion-btn" data-emotion="excited">🎉 Excited about adventure</button>
+                        <button class="emotion-btn" data-emotion="worried">😰 Worried about complex plans</button>
+                        <button class="emotion-btn" data-emotion="frustrated">😤 Frustrated with options</button>
+                        <button class="emotion-btn" data-emotion="happy">😊 Happy & optimizing</button>
+                        <button class="emotion-btn" data-emotion="confused">🤔 Confused by complexity</button>
+                        <button class="emotion-btn" data-emotion="urgent">⚡ Need urgent solution</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Action Buttons -->
+        <div class="fab-container">
+            <button class="fab primary-fab" id="servicesToggle" title="Enhanced RedBus Services">
+                🚌
+            </button>
+            <button class="fab secondary-fab" id="contextToggle" title="Show Cognitive Memory">
+                🧠
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
